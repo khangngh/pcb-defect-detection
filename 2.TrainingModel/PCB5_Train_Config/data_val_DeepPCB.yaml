@@ -1,0 +1,9 @@
+path: /kaggle/input/datasets/nghmkhang/pcb5-mergeaug/PCB5_Merged
+train: images/train
+val: /kaggle/working/PCB5_Train_Config/val_DeepPCB.txt
+names:
+  0: spur
+  1: mouse_bite
+  2: open_circuit
+  3: short
+  4: spurious_copper

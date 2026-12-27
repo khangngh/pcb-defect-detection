@@ -1,0 +1,8 @@
+Data thô trước khi xử lý:
+	- DeepPCB : https://github.com/tangsanli5201/DeepPCB
+	- DsPCBSD+ : https://figshare.com/articles/dataset/DsPCBSD_/24970329?file=44069552
+	- HRIPCB : https://www.kaggle.com/datasets/akhatova/pcb-defects
+
+Data sau khi chuẩn hoá định dạng yolo đã chia lại train/test/val: https://www.kaggle.com/datasets/khangisme/pcb-dataset-raw
+
+Sau khi Augmentation: https://www.kaggle.com/datasets/nghmkhang/pcb5-mergeaug
